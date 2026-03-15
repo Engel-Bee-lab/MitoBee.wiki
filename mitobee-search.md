@@ -23,6 +23,20 @@ These metrics are combined into a score that ranks candidate references.
 - Reference datasets: Includes either mitogenomes or specific genes
   Based on this, add params `--mode mitogenome` or `--mode gene`.
 
+## Example command 
+
+```
+    #If a closely related mitochondrial genome is not available, but a gene is, like cox  or rRNA genes
+    #Download the reference genes you would like to use of the closely related genomes
+
+    #to search against mitogenomes refernece set
+    mitobee gene --input test-files/mitogenomes --extn fasta --ref_seq  test-files/ref --output output -k all --mitogenome
+
+    #to search against mitogenomes refernece gene set 
+    mitobee gene --input test-files/mitogenomes --extn fasta --ref_seq  test-files/ref --output output -k all --genes 
+
+```
+
 ## Outputs 
 For each sample, the workflow produces intermediate mapping statistics as well as a final ranked summary:
 - PROCESSING 
