@@ -32,6 +32,10 @@ This module of **MitoBee** reconstructs a mitochondrial genome by extracting rea
 
 For each sample, the module produces:
 - PROCESSING: All the intermediate results from all the tools run
+  - 1_fastp: FastP outputs for quality control of metagenomes 
+  - Host_cleaned: mapping results, bam files, fastq files including reads mapped
+  - Host_cleaned/mitogenome: Building the consensus mitogenome intermediate files
+
 - REPORTS:
   - QC/<sample>_qc_report.txt: Includes the QC stats for each metagenome. For example:  
 
