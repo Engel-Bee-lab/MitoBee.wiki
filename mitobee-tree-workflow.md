@@ -39,4 +39,11 @@ These genes are commonly used for species identification and allow users to comp
 - mitogenomes set, a directory
 
 ## Output 
-- PROCESSING: 
+- PROCESSING: Intermediate file 
+  - mitogenome/<sample>_consensus_mitogenome: MITOS outputs 
+  - mitogenome/mafft: Mafft alignments 
+  - mitogenome/iqtree: Tree results
+- REPORTS
+  - tree/mitogenome_phylo_tree.treefile
+  - tree/mitogenome_phylo_tree.log
+
