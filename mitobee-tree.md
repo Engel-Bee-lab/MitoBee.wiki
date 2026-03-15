@@ -38,6 +38,15 @@ These genes are commonly used for species identification and allow users to comp
 ## Input
 - mitogenomes set, a directory
 
+## Example command 
+
+```
+    #After the mitogenomes are made from the mitobee run results. Add other references to build a tree
+    #Once again example with test files
+    mitobee tree --input test-files/mitogenomes --extn fasta --output output -k all
+
+```
+
 ## Output 
 - PROCESSING: Intermediate file 
   - mitogenome/<sample>_consensus_mitogenome: MITOS outputs 
