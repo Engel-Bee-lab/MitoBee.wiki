@@ -33,14 +33,30 @@ This module of **MitoBee** reconstructs a mitochondrial genome by extracting rea
 For each sample, the module produces:
 - PROCESSING: All the intermediate results from all the tools run
 - REPORTS:
-  - QC/: Includes the QC stats for each metagenome. For example:  
+  - QC/<sample>_qc_report.txt: Includes the QC stats for each metagenome. For example:  
 
-Sample: test1
-Total Reads: 12768112
-QC Reads: 12768114
-Mapped Reads: 3447
-Percentage of Mapped Reads: 0.03%
+Sample: test1 \
+Total Reads: 12768112 \ 
+QC Reads: 12768114 \
+Mapped Reads: 3447 \
+Percentage of Mapped Reads: 0.03% \
 
+  - final_host_qc_summary.txt: All the QC stats in one file 
+
+|sample|	total_reads|	QC_reads|	mapped_reads|	percent_mapped|
+|------|------|-----|-----|-----|
+|tSTS|	12768112|	12768114|	3447|	0.03|
+|cdbjs|	362050|	362050|	498	|0.14|
+|test1|	6655074|	6659740|	3631293|	54.53|
+|test2|	5394142|	5394269|	376121|	6.97|
+
+  - mitogenome_consensus_summary.tsv: Consensus mitogenome stats
+
+|filename|	header|	length|	GC_content|	N_count|	N_fraction|	QC_status|
+|test1_consensus.fasta|	test1_CM009947.2|	16471|	15.03|	139|	0.0084|	PASS|
+|test2_consensus.fasta|	test2_CM009947.2|	16471| 14.95|	216|	0.0131|	PASS|
+
+  - mitogenome/<sample name>_consensus.fasta: Includes the resulting mitogenome generated from the mapped reads from the metagenome. If they pass the quality. 
 
 Samples that fail the masking threshold (>33% Ns) will **not produce a final mitogenome sequence**, indicating that insufficient mitochondrial signal was present in the dataset.
 
