@@ -28,6 +28,16 @@ This module of **MitoBee** reconstructs a mitochondrial genome by extracting rea
 - Metagenomic reads, paired end 
 - Reference host
 
+## Example command 
+
+```
+    #Running mitobee with test files available in the repo
+    mitobee run --input test-files/metagenomes --extn fastq.gz \
+         --pattern_r1 _R1 --pattern_r2 _R2 \
+         --host_seq test-files/am-dh4.fasta \
+         --output output
+```
+
 ## Output
 
 For each sample, the module produces:
