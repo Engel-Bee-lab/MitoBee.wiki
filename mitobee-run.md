@@ -29,14 +29,25 @@ This module of **MitoBee** reconstructs a mitochondrial genome by extracting rea
 - Reference host
 
 ## Example command 
+There are two modes for running this command
+1. mitogenome: Where the complete mtDNA will be used to build a consensus mtDNA from each metagenome sample
 
 ```
     #Running mitobee with test files available in the repo
     mitobee run --input test-files/metagenomes --extn fastq.gz \
          --pattern_r1 _R1 --pattern_r2 _R2 \
          --host_seq test-files/am-dh4.fasta \
-         --output output
+         --output output --mode mitogenome
 ```
+
+2. genes: In this case, the user can provide a closely related core mtgene. 
+Reasoning: Often the CO1 genes or the cytB/cob gene are sequenced for more hosts, but not the entire mitogenome. In these cases, the user can also run this workflow to build consensus genes from metagenomes. 
+
+```
+    #Currently under testing
+
+```
+
 
 ## Output
 
