@@ -21,7 +21,8 @@ These metrics are combined into a score that ranks candidate references.
 ## Inputs
 - Metagenome reads, Illumina paired end reads 
 - Reference datasets: Includes either mitogenomes or specific genes
-  Based on this, add params `--mode mitogenome` or `--mode gene`.
+  Based on this, add params `--mode mitogenome` or `--mode genes`.
+  
 
 ## Example command 
 
@@ -30,10 +31,10 @@ These metrics are combined into a score that ranks candidate references.
     #Download the reference genes you would like to use of the closely related genomes
 
     #to search against mitogenomes refernece set
-    mitobee gene --input test-files/mitogenomes --extn fasta --ref_seq  test-files/ref --output output -k all --mitogenome
+    mitobee gene --input test-files/mitogenomes --extn fasta --ref_seq  test-files/ref --output output -k all --mode mitogenome
 
     #to search against mitogenomes refernece gene set 
-    mitobee gene --input test-files/mitogenomes --extn fasta --ref_seq  test-files/ref --output output -k all --genes 
+    mitobee gene --input test-files/mitogenomes --extn fasta --ref_seq  test-files/ref --output output -k all --mode genes 
 
 ```
 
